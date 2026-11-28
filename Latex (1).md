@@ -32,7 +32,7 @@ A LaTeX document consists of two main parts:
 \begin{document}
 
 \title{My First Document}
-\author{Ankit Gupta}
+\author{omesh garg}
 \maketitle
 
 \section{Introduction}

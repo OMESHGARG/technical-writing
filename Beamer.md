@@ -26,7 +26,7 @@ A basic Beamer presentation follows this structure:
 \usetheme{Madrid}
 
 \title{Introduction to Beamer}
-\author{Ankit Gupta}
+\author{omesh garg}
 \institute{MNIT Jaipur}
 \date{\today}
 
